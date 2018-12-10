@@ -14,10 +14,10 @@ Burp, a clone of the website Yelp, allows users to write reviews for businesses 
 4. Search/Filter (1 day)
    * Users can search for restaurants by name, location, or keywords
    * Users can filter restaurants based on distance or price
-5. Reviews/Ratings(1 day)
+5. Reviews/Ratings (1 day)
    * Users can create or edit reviews when they are signed in
    * Anyone can see reviews of a business
-6. Map(1 day)
+6. Map (1 day)
    * Users are able to see restaurants using an embedded Google Map
    * Users can click on restaurants on the map to pull up the business' page
    * Search results change dynamically based on map location
