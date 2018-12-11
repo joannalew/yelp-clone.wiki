@@ -4,44 +4,54 @@
       users: {
          1: {
             id: 1,
-            first_name: 'joe',
-            last_name: 'smith',
-            password_digest: 'TWFuIGlzIGRpc3Rpbmd1aXNoZWQsIG5vdCB',
+            firstName: 'joe',
+            lastName: 'smith',
             email: 'joesmith@mail.com',
-            zip_code: 90025
+            zipCode: '90025'
          }
       },
       businesses: {
          1: {
             id: 1,
-            business_name: 'Cool Beans',
+            businessName: 'Cool Beans',
             address: '123 Null St',
             city: 'Neverland',
             state: 'NO',
-            zip_code: 01101,
-            price: 2,
-         }
-      },
-      prices: {
-         1: {
-            id: 1,
-            min_cost: 0,
-            max_cost: 10,
+            zipCode: '01010',
+            longitude: 37.774929,
+            latitude: -122.419418,
          }
       },
       reviews: {
          1: {
             id: 1,
             body: 'Best soybeans in all of Neverland! Perfect spot for a quick bean lunch.',
-            user_id: 1,
-            business_id: 1
+            rating: 5,
+            userId: 1,
+            businessId: 1
          }
       },
       categories: {
          1: {
             id: 1,
-            cat_name: 'cafe'
+            categoryName: 'Cafes'
+         },
+         2: {
+            id: 2,
+            categoryName: 'Vegetarian'
          }
+      },
+      businessCategories: {
+        1: {
+           id: 1,
+           businessId: 1,
+           categoryId: 1
+        },
+        2: {
+           id: 2,
+           businessId: 1,
+           categoryId: 2
+        }
       }
    },
 
