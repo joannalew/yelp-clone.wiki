@@ -26,7 +26,6 @@ column name     | data type | details
 `latitude`        | float     | 
 `phone`           | string    | 
 `website`         | string    | 
-`price`           | float     | not null
 `created_at`      | string    | not null
 `updated_at`      | string    | not null   
 
@@ -38,7 +37,7 @@ column name     | data type | details
 ----------------|-----------|-----------------------
 `id`              | integer   | not null, primary key
 `body`            | string    | not null
-`rating`          | float     | not null
+`rating`          | integer    | not null
 `business_id`     | integer    | not null, foreign key, indexed
 `user_id`         | integer    | not null, foreign key, indexed
 `created_at`      | string    | not null
