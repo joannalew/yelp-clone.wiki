@@ -18,7 +18,7 @@ Request | Path | Details
 ### `restaurant`
 Request | Path | Details
 ----------------|-----------|-----------------------
-`GET` | `/api/business` | Return all businesses that match specifications
+`GET` | `/api/businesses` | Return all businesses that match specifications
 `GET` | `/api/business/:id` | Returns the business with matching id
 
 ### `reviews`
